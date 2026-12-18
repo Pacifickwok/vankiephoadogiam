@@ -7,7 +7,7 @@ Mod ảnh manhua cho game Vạn Kiếp Tu Tiên (NPC, nhân vật chính, quái,
 **Cách 1 — Cài bằng link (nhẹ, khuyên dùng):** trong game vào Mods → Cài mod → dán link:
 
 ```
-https://github.com/Pacifickwok/vankiephoadogiam/raw/main/van-kiep-hoa-do-giam-nhe.zip
+https://raw.githubusercontent.com/Pacifickwok/vankiephoadogiam/main/van-kiep-hoa-do-giam-nhe.zip
 ```
 
 Mod tự tải ảnh và cập nhật khi có mạng. Mở game có mạng một lúc để nó tải hết ảnh trước khi chơi offline.
